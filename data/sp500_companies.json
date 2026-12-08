@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:24:09.728Z",
+  "updated_at": "2026-12-08T03:04:23.432Z",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "companies": [
     {
@@ -71,11 +71,6 @@
       "symbol": "AEP",
       "name": "American Electric Power",
       "sector": "Electric Utilities"
-    },
-    {
-      "symbol": "AES",
-      "name": "AES Corporation",
-      "sector": "Independent Power Producers & Energy Traders"
     },
     {
       "symbol": "AFL",
@@ -1953,6 +1948,11 @@
       "sector": "Investment Banking & Brokerage"
     },
     {
+      "symbol": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Commercial & Residential Mortgage Finance"
+    },
+    {
       "symbol": "RL",
       "name": "Ralph Lauren Corporation",
       "sector": "Apparel, Accessories & Luxury Goods"
@@ -2036,6 +2036,11 @@
       "symbol": "SMCI",
       "name": "Supermicro",
       "sector": "Technology Hardware, Storage & Peripherals"
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja",
+      "sector": "Household Appliances"
     },
     {
       "symbol": "SNA",
@@ -2146,11 +2151,6 @@
       "symbol": "TDY",
       "name": "Teledyne Technologies",
       "sector": "Electronic Equipment & Instruments"
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Life Sciences Tools & Services"
     },
     {
       "symbol": "TEL",

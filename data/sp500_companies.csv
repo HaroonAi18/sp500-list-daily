@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,Human Resource & Employment Services
 ADSK,Autodesk,Application Software
 AEE,Ameren,Multi-Utilities
 AEP,American Electric Power,Electric Utilities
-AES,AES Corporation,Independent Power Producers & Energy Traders
 AFL,Aflac,Life & Health Insurance
 AIG,American International Group,Multi-line Insurance
 AIZ,Assurant,Multi-line Insurance
@@ -389,6 +388,7 @@ REG,Regency Centers,Retail REITs
 REGN,Regeneron Pharmaceuticals,Biotechnology
 RF,Regions Financial Corporation,Regional Banks
 RJF,Raymond James Financial,Investment Banking & Brokerage
+RKT,Rocket Companies,Commercial & Residential Mortgage Finance
 RL,Ralph Lauren Corporation,Apparel  Accessories & Luxury Goods
 RMD,ResMed,Health Care Equipment
 ROK,Rockwell Automation,Electrical Components & Equipment
@@ -406,6 +406,7 @@ SJM,J.M. Smucker Company (The),Packaged Foods & Meats
 SKYD,Skydance,Movies & Entertainment
 SLB,Schlumberger,Oil & Gas Equipment & Services
 SMCI,Supermicro,Technology Hardware  Storage & Peripherals
+SN,SharkNinja,Household Appliances
 SNA,Snap-on,Industrial Machinery & Supplies & Components
 SNDK,Sandisk,Technology Hardware  Storage & Peripherals
 SNPS,Synopsys,Application Software
@@ -428,7 +429,6 @@ SYY,Sysco,Food Distributors
 T,AT&T,Integrated Telecommunication Services
 TDG,TransDigm Group,Aerospace & Defense
 TDY,Teledyne Technologies,Electronic Equipment & Instruments
-TECH,Bio-Techne,Life Sciences Tools & Services
 TEL,TE Connectivity,Electronic Manufacturing Services
 TER,Teradyne,Semiconductor Materials & Equipment
 TFC,Truist Financial,Diversified Banks

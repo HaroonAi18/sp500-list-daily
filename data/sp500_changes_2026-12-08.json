@@ -1,0 +1,26 @@
+{
+  "added": [
+    {
+      "symbol": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Commercial & Residential Mortgage Finance"
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja",
+      "sector": "Household Appliances"
+    }
+  ],
+  "removed": [
+    {
+      "symbol": "AES",
+      "name": "AES Corporation",
+      "sector": "Independent Power Producers & Energy Traders"
+    },
+    {
+      "symbol": "TECH",
+      "name": "Bio-Techne",
+      "sector": "Life Sciences Tools & Services"
+    }
+  ]
+}
