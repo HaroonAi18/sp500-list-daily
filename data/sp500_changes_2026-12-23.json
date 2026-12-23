@@ -1,0 +1,26 @@
+{
+  "added": [
+    {
+      "symbol": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Oil & Gas Storage & Transportation"
+    },
+    {
+      "symbol": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Biotechnology"
+    }
+  ],
+  "removed": [
+    {
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "sector": "Office REITs"
+    },
+    {
+      "symbol": "MOS",
+      "name": "Mosaic Company (The)",
+      "sector": "Fertilizers & Agricultural Chemicals"
+    }
+  ]
+}

@@ -39,7 +39,6 @@ APH,Amphenol,Electronic Components
 APO,Apollo Global Management,Asset Management & Custody Banks
 APP,AppLovin,Advertising
 APTV,Aptiv,Automotive Parts & Equipment
-ARE,Alexandria Real Estate Equities,Office REITs
 ARES,Ares Management,Asset Management & Custody Banks
 ATO,Atmos Energy,Gas Utilities
 AVGO,Broadcom,Semiconductors
@@ -281,6 +280,7 @@ LIN,Linde plc,Industrial Gases
 LITE,Lumentum,Communications Equipment
 LLY,Lilly (Eli),Pharmaceuticals
 LMT,Lockheed Martin,Aerospace & Defense
+LNG,Cheniere Energy,Oil & Gas Storage & Transportation
 LNT,Alliant Energy,Electric Utilities
 LOW,Lowe's,Home Improvement Retail
 LRCX,Lam Research,Semiconductor Materials & Equipment
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Construction Materials
 MMM,3M,Industrial Conglomerates
 MNST,Monster Beverage,Soft Drinks & Non-alcoholic Beverages
 MO,Altria,Tobacco
-MOS,Mosaic Company (The),Fertilizers & Agricultural Chemicals
 MPC,Marathon Petroleum,Oil & Gas Refining & Marketing
 MPWR,Monolithic Power Systems,Semiconductors
 MRK,Merck & Co.,Pharmaceuticals
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Investment Banking & Brokerage
 RKT,Rocket Companies,Commercial & Residential Mortgage Finance
 RL,Ralph Lauren Corporation,Apparel  Accessories & Luxury Goods
 RMD,ResMed,Health Care Equipment
+ROIV,Roivant Sciences,Biotechnology
 ROK,Rockwell Automation,Electrical Components & Equipment
 ROL,Rollins  Inc.,Environmental & Facilities Services
 ROP,Roper Technologies,Electronic Equipment & Instruments

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:57:55.000Z",
+  "updated_at": "2026-12-23T19:38:58.247Z",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "companies": [
     {
@@ -201,11 +201,6 @@
       "symbol": "APTV",
       "name": "Aptiv",
       "sector": "Automotive Parts & Equipment"
-    },
-    {
-      "symbol": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Office REITs"
     },
     {
       "symbol": "ARES",
@@ -1413,6 +1408,11 @@
       "sector": "Aerospace & Defense"
     },
     {
+      "symbol": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Oil & Gas Storage & Transportation"
+    },
+    {
       "symbol": "LNT",
       "name": "Alliant Energy",
       "sector": "Electric Utilities"
@@ -1541,11 +1541,6 @@
       "symbol": "MO",
       "name": "Altria",
       "sector": "Tobacco"
-    },
-    {
-      "symbol": "MOS",
-      "name": "Mosaic Company (The)",
-      "sector": "Fertilizers & Agricultural Chemicals"
     },
     {
       "symbol": "MPC",
@@ -1961,6 +1956,11 @@
       "symbol": "RMD",
       "name": "ResMed",
       "sector": "Health Care Equipment"
+    },
+    {
+      "symbol": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Biotechnology"
     },
     {
       "symbol": "ROK",
